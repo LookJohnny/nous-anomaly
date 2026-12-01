@@ -1,4 +1,6 @@
-# nous-anomaly
+# nous-anomaly（已归档并入 `nous-agent-safety/anomaly`）
+
+> **仓库整合说明（2026-12）**：本仓库已整体并入主公开仓库 **[`LookJohnny/nous-agent-safety/anomaly`](https://github.com/LookJohnny/nous-agent-safety/tree/main/anomaly)** 统一维护与运行 CI，本独立仓库保留作历史链接归档，后续不再单独更新。
 
 **在大模型的内部激活上做异常检测：模型"状态不对"时，能不能不靠标注就发现？**
 
